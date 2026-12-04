@@ -180,7 +180,11 @@ The deflection increases slightly from 5.72 mm to 5.92 mm, but remains below the
 
 ## Final Design and Conclusions
 
+![Truss](/assets/images/pedestrian-bridge/truss.jpg)
+
 The final preliminary design uses a symmetric, four-panel Warren-type truss with a 12 m span, 2.5 m height, and 2 m bridge width. Two identical longitudinal trusses support the bridge deck and are connected by floor beams.
+
+![cs](/assets/images/pedestrian-bridge/CS.jpg)
 
 After comparing three material and cross-sectional configurations, a 20 × 20 × 2 mm square hollow section made from A36 structural steel was selected. This configuration reduces material usage compared with a solid square section while retaining the stiffness and strength of steel.
 
