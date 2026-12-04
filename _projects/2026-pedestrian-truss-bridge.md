@@ -46,7 +46,7 @@ The preliminary design consists of two identical four-panel Warren trusses spann
 The lower chord consists of four 3 m members, while the upper chord consists of three 3 m members. Eight diagonal members connect the upper and lower joints to form a symmetrical triangular structure.
 
 The bridge is supported by a pin at the left end and a roller at the right end. The two longitudinal trusses support the bridge deck and are connected by  floor beams. 
-![Bridge Geometry](/assets/images/pedestrian-bridge/bridgegeometry.jpg)
+![Bridge Geometry](/assets/images/pedestrian-bridge/geometry.jpg)
 
 The design is evaluated based on member forces, vertical deflection, and total structural mass.  
 
@@ -70,11 +70,14 @@ To perform the pin-jointed truss analysis, the distributed load is converted int
 | Center joint | 3.75 kN |
 | Interior joint 2 | 3.75 kN |
 | Right end joint | 1.875 kN |
+
 The resulting concentrated loads sum to 15 kN per truss, preserving the original total pedestrian loading.
 
 ### Support Reactions
 
-Applying horizontal and vertical force equilibrium gives the following support reactions: E_x=0, E_y=7.5 kN & I_y=7.5 kN
+Applying horizontal and vertical force equilibrium gives the following support reactions: 
+
+E_x=0, E_y=7.5 kN & I_y=7.5 kN
 
 The reactions are equal due to the symmetrical geometry and loading. 
 
@@ -90,6 +93,9 @@ The second iteration replaces the solid bars with 20 × 20 × 2 mm square hollow
 ### Iteration 3: Square Hollow Aluminum
 The third iteration keeps the square hollow cross-section but uses 6061-T6 aluminum. Aluminum greatly reduces self-weight because of its lower density. However, its lower elastic modulus results in greater structural deflection under the same loading conditions.
 ### Comparison of Design Iterations
+
+![Iteration](/assets/images/pedestrian-bridge/iteration.jpg)
+
 | Property | Iteration 1 | Iteration 2 | Iteration 3 |
 |---|---|---|---|
 | Material | A36 steel | A36 steel | 6061-T6 aluminum |
@@ -133,6 +139,7 @@ The corresponding factors of safety against yielding are 4.57 in tension and 4.0
 ### Unit-Load Method
 
 The unit-load method was used to determine the vertical deflection at joint G, located at the center of the truss.
+
 ![Deflection](/assets/images/pedestrian-bridge/deflection.jpg)
 
 ### Pedestrian-Load Deflection
@@ -160,6 +167,7 @@ The resulting support reactions, including pedestrian loading and truss self-wei
 After incorporating self-weight, the updated maximum member forces are:
 - Maximum tension: 8.160 kN
 - Maximum compression: 9.305 kN
+
 The corresponding axial stresses are: 56.67 MPa (tension) and 64.62 MPa (compression)
 
 The updated factors of safety against yielding are 4.41 in tension and 3.87 in compression. Both remain above the required minimum of 2.
