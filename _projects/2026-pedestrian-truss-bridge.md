@@ -3,7 +3,7 @@ layout: project
 title: Pedestrian Truss Bridge Design
 description: The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction.
 featured: false   # change to true to always show this project on your home page
-image: "{{ '/assets/images/pedestrian-bridge/truss.jpg' | relative_url }}"
+image: ![Truss]({{ '/assets/images/pedestrian-bridge/truss.jpg' | relative_url }})
 imagealt: Pedestrian Bridge Truss Design
 ---
 
