@@ -58,7 +58,7 @@ The design is evaluated based on member forces, vertical deflection, and total s
 
 The total pedestrian load of 30 kN is distributed equally between the two longitudinal trusses, resulting in a 15 kN vertical load per truss.
 
-Assuming the pedestrian load is uniformly distributed along the 12 m bridge span, the equivalent distributed load on each truss is: w=1.25 kN.m
+Assuming the pedestrian load is uniformly distributed along the 12 m bridge span, the equivalent distributed load on each truss is: w=1.25 kN/m
 
 ### Joint Load Distribution
 
@@ -80,7 +80,8 @@ The resulting concentrated loads sum to 15 kN per truss, preserving the original
 
 Applying horizontal and vertical force equilibrium gives the following support reactions: 
 
-E_x=0, E_y=7.5 kN & I_y=7.5 kN
+E_x=0, 
+E_y=7.5 kN & I_y=7.5 kN
 
 The reactions are equal due to the symmetrical geometry and loading. 
 
