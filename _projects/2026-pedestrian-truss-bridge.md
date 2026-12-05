@@ -1,5 +1,5 @@
 ---
-layout: Project
+layout: project
 title: Pedestrian Truss Bridge Design
 description: The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction.
 featured: false   # change to true to always show this project on your home page
@@ -46,6 +46,7 @@ The preliminary design consists of two identical four-panel Warren trusses spann
 The lower chord consists of four 3 m members, while the upper chord consists of three 3 m members. Eight diagonal members connect the upper and lower joints to form a symmetrical triangular structure.
 
 The bridge is supported by a pin at the left end and a roller at the right end. The two longitudinal trusses support the bridge deck and are connected by  floor beams. 
+
 ![Bridge Geometry]({{ '/assets/images/pedestrian-bridge/geometry.jpg' | relative_url }})
 
 The design is evaluated based on member forces, vertical deflection, and total structural mass.  
@@ -61,7 +62,7 @@ Assuming the pedestrian load is uniformly distributed along the 12 m bridge span
 ### Joint Load Distribution
 
 To perform the pin-jointed truss analysis, the distributed load is converted into equivalent concentrated loads at the lower chord joints.
-![Equivalent Load](/assets/images/pedestrian-bridge/eqload.jpg)
+![Equivalent Load]({{ '/assets/images/pedestrian-bridge/eqload.jpg' | relative_url }})
 
 | Joint | Applied Load |
 |---|---:|
@@ -94,7 +95,7 @@ The second iteration replaces the solid bars with 20 × 20 × 2 mm square hollow
 The third iteration keeps the square hollow cross-section but uses 6061-T6 aluminum. Aluminum greatly reduces self-weight because of its lower density. However, its lower elastic modulus results in greater structural deflection under the same loading conditions.
 ### Comparison of Design Iterations
 
-![Iteration](/assets/images/pedestrian-bridge/iteration.jpg)
+![Design Iterations]({{ '/assets/images/pedestrian-bridge/iteration.jpg' | relative_url }})
 
 | Property | Iteration 1 | Iteration 2 | Iteration 3 |
 |---|---|---|---|
@@ -116,13 +117,16 @@ The method of joints was used to determine the internal axial forces in the trus
 
 
 The joint equilibrium calculations are shown below.
-![Joint Calculations](/assets/images/pedestrian-bridge/memberforceanalysis.jpg)
-![Joint Calculations](/assets/images/pedestrian-bridge/joints1.jpg)
+![Member Force Analysis]({{ '/assets/images/pedestrian-bridge/memberforceanalysis.jpg' | relative_url }})
+![Joint Calculations 1]({{ '/assets/images/pedestrian-bridge/joints1.jpg' | relative_url }})
 
-![Joint Calculations](/assets/images/pedestrian-bridge/joints2.jpg)
-![Joint Calculations](/assets/images/pedestrian-bridge/joints3.jpg)
-![Joint Calculations](/assets/images/pedestrian-bridge/joints4.jpg)
-![Joint Calculations](/assets/images/pedestrian-bridge/jointssum.jpg)
+![Joint Calculations 2]({{ '/assets/images/pedestrian-bridge/joints2.jpg' | relative_url }})
+
+![Joint Calculations 3]({{ '/assets/images/pedestrian-bridge/joints3.jpg' | relative_url }})
+
+![Joint Calculations 4]({{ '/assets/images/pedestrian-bridge/joints4.jpg' | relative_url }})
+
+![Combined Joint Calculations]({{ '/assets/images/pedestrian-bridge/jointssum.jpg' | relative_url }})
 
 The maximum tensile force is 7.875 kN, while the maximum compressive force is 9.0 kN.
 ### Stress and Factor of Safety
@@ -140,7 +144,7 @@ The corresponding factors of safety against yielding are 4.57 in tension and 4.0
 
 The unit-load method was used to determine the vertical deflection at joint G, located at the center of the truss.
 
-![Deflection](/assets/images/pedestrian-bridge/deflection.jpg)
+![Deflection Analysis]({{ '/assets/images/pedestrian-bridge/deflection.jpg' | relative_url }})
 
 ### Pedestrian-Load Deflection
 
@@ -153,10 +157,13 @@ This is below the allowable deflection of 25 mm, so the preliminary design passe
 ### Truss Self-Weight
 
 The self-weight of the main truss members was incorporated into the final design verification.
-![Weight Calculations](/assets/images/pedestrian-bridge/weight1.jpg)
-![Weight Calculations](/assets/images/pedestrian-bridge/weight2.jpg)
-![Weight Calculations](/assets/images/pedestrian-bridge/weightsum.jpg)
-![Weight Calculations](/assets/images/pedestrian-bridge/weightdeflection.jpg)
+![Weight Calculations 1]({{ '/assets/images/pedestrian-bridge/weight1.jpg' | relative_url }})
+
+![Weight Calculations 2]({{ '/assets/images/pedestrian-bridge/weight2.jpg' | relative_url }})
+
+![Total Weight Calculations]({{ '/assets/images/pedestrian-bridge/weightsum.jpg' | relative_url }})
+
+![Weight and Deflection Analysis]({{ '/assets/images/pedestrian-bridge/weightdeflection.jpg' | relative_url }})
 
 The calculated mass of one longitudinal truss is approximately 50.102 kg, corresponding to a weight of 0.4915 kN. The weight of each member is distributed equally to its two end joints.
 
@@ -180,11 +187,11 @@ The deflection increases slightly from 5.72 mm to 5.92 mm, but remains below the
 
 ## Final Design and Conclusions
 
-![Truss](/assets/images/pedestrian-bridge/truss.jpg)
+![Truss]({{ '/assets/images/pedestrian-bridge/truss.jpg' | relative_url }})
 
 The final preliminary design uses a symmetric, four-panel Warren-type truss with a 12 m span, 2.5 m height, and 2 m bridge width. Two identical longitudinal trusses support the bridge deck and are connected by floor beams.
 
-![cs](/assets/images/pedestrian-bridge/CS.jpg)
+![Cross Section]({{ '/assets/images/pedestrian-bridge/CS.jpg' | relative_url }})
 
 After comparing three material and cross-sectional configurations, a 20 × 20 × 2 mm square hollow section made from A36 structural steel was selected. This configuration reduces material usage compared with a solid square section while retaining the stiffness and strength of steel.
 
