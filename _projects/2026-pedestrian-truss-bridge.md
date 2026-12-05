@@ -63,6 +63,7 @@ Assuming the pedestrian load is uniformly distributed along the 12 m bridge span
 ### Joint Load Distribution
 
 To perform the pin-jointed truss analysis, the distributed load is converted into equivalent concentrated loads at the lower chord joints.
+
 ![Equivalent Load]({{ '/assets/images/pedestrian-bridge/eqload.jpg' | relative_url }})
 
 | Joint | Applied Load |
@@ -118,11 +119,17 @@ The method of joints was used to determine the internal axial forces in the trus
 
 
 The joint equilibrium calculations are shown below.
+
 ![Member Force Analysis]({{ '/assets/images/pedestrian-bridge/memberforceanalysis.jpg' | relative_url }})
+
 ![Joint Calculations 1]({{ '/assets/images/pedestrian-bridge/joints1.jpg' | relative_url }})
+
 ![Joint Calculations 2]({{ '/assets/images/pedestrian-bridge/joints2.jpg' | relative_url }})
+
 ![Joint Calculations 3]({{ '/assets/images/pedestrian-bridge/joints3.jpg' | relative_url }})
+
 ![Joint Calculations 4]({{ '/assets/images/pedestrian-bridge/joints4.jpg' | relative_url }})
+
 ![Combined Joint Calculations]({{ '/assets/images/pedestrian-bridge/jointssum.jpg' | relative_url }})
 
 The maximum tensile force is 7.875 kN, while the maximum compressive force is 9.0 kN.
@@ -154,9 +161,13 @@ This is below the allowable deflection of 25 mm, so the preliminary design passe
 ### Truss Self-Weight
 
 The self-weight of the main truss members was incorporated into the final design verification.
+
 ![Weight Calculations 1]({{ '/assets/images/pedestrian-bridge/weight1.jpg' | relative_url }})
+
 ![Weight Calculations 2]({{ '/assets/images/pedestrian-bridge/weight2.jpg' | relative_url }})
+
 ![Total Weight Calculations]({{ '/assets/images/pedestrian-bridge/weightsum.jpg' | relative_url }})
+
 ![Weight and Deflection Analysis]({{ '/assets/images/pedestrian-bridge/weightdeflection.jpg' | relative_url }})
 
 The calculated mass of one longitudinal truss is approximately 50.102 kg, corresponding to a weight of 0.4915 kN. The weight of each member is distributed equally to its two end joints.
