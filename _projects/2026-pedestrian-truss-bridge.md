@@ -16,6 +16,7 @@ The objective of this project is to design a lightweight pedestrian truss bridge
 The project involves developing and evaluating truss configurations, analyzing internal member forces, selecting appropriate materials and cross-sectional geometries, and optimizing the final design.
 
 ## Design Requirements
+
 | Parameter | Requirement |
 |---|---|
 | Bridge span | 12 m |
