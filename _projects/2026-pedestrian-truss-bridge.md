@@ -46,7 +46,7 @@ The preliminary design consists of two identical four-panel Warren trusses spann
 The lower chord consists of four 3 m members, while the upper chord consists of three 3 m members. Eight diagonal members connect the upper and lower joints to form a symmetrical triangular structure.
 
 The bridge is supported by a pin at the left end and a roller at the right end. The two longitudinal trusses support the bridge deck and are connected by  floor beams. 
-![Bridge Geometry](/assets/images/pedestrian-bridge/geometry.jpg)
+![Bridge Geometry]({{ '/assets/images/pedestrian-bridge/geometry.jpg' | relative_url }})
 
 The design is evaluated based on member forces, vertical deflection, and total structural mass.  
 
